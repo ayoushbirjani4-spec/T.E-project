@@ -1,0 +1,12 @@
+services:
+  mongodb:
+    image: mongo:8
+    container_name: khazaano-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - khazaano_mongo_data:/data/db
+
+volumes:
+  khazaano_mongo_data:

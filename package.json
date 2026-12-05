@@ -1,0 +1,17 @@
+{
+  "name": "khazaano-mern",
+  "version": "1.0.0",
+  "description": "Khazaano (خزانو) — Circular Waste-to-Paper E-Commerce & Reclamation Platform (MERN Stack)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c green,yellow \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build",
+    "test:server": "npm --prefix server test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

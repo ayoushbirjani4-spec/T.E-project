@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <rect width="600" height="480" fill="#ECE7D9"/>
+  <circle cx="445" cy="140" r="130" fill="#75B843" fill-opacity="0.14"/>
+  <!-- Pages block -->
+  <rect x="195" y="96" width="240" height="304" rx="10" fill="#FAF7EE" stroke="#1F4E30" stroke-width="2"/>
+  <!-- Kraft notebook cover -->
+  <rect x="176" y="86" width="240" height="306" rx="10" fill="#7A4A28" stroke="#4A2B16" stroke-width="2.5"/>
+  <!-- Forest spine strip -->
+  <rect x="176" y="86" width="38" height="306" rx="8" fill="#1F4E30"/>
+  <!-- Elastic band -->
+  <rect x="378" y="86" width="12" height="306" fill="#2A7B44"/>
+  <!-- Stitched emblem -->
+  <rect x="242" y="156" width="118" height="148" rx="8" fill="#FAF6EC"/>
+  <rect x="268" y="182" width="10" height="42" rx="2" fill="#7A4A28"/>
+  <path d="M278 202 C284 186, 304 180, 310 180 C308 194, 294 204, 278 202Z" fill="#2A7B44"/>
+  <path d="M278 204 C290 204, 304 212, 308 224 C294 225, 282 216, 278 204Z" fill="#75B843"/>
+  <text x="301" y="256" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#1F4E30">FIELD JOURNAL</text>
+  <text x="301" y="274" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#7A4A28">100 GSM • DOTTED A5</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <rect width="600" height="480" fill="#ECE6D7"/>
+  <circle cx="460" cy="120" r="130" fill="#7A4A28" fill-opacity="0.1"/>
+  <!-- Unrolled kraft tail -->
+  <path d="M180 250 L495 250 L465 360 L150 360 Z" fill="#9E6A43" stroke="#5A361C" stroke-width="2.5"/>
+  <!-- Ribbed kraft lines -->
+  <line x1="210" y1="275" x2="470" y2="275" stroke="#7A4A28" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="190" y1="305" x2="455" y2="305" stroke="#7A4A28" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="175" y1="335" x2="445" y2="335" stroke="#7A4A28" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Kraft cylinder roll -->
+  <rect x="115" y="135" width="320" height="122" rx="61" fill="#7A4A28" stroke="#4D2C16" stroke-width="2.5"/>
+  <ellipse cx="176" cy="196" rx="44" ry="61" fill="#A6744D" stroke="#4D2C16" stroke-width="2.5"/>
+  <ellipse cx="176" cy="196" rx="18" ry="25" fill="#4D2C16"/>
+  <!-- Green eco belly label -->
+  <rect x="275" y="135" width="94" height="122" fill="#1F4E30"/>
+  <path d="M322 174 C308 168, 304 152, 314 146 C326 150, 330 162, 322 174Z" fill="#75B843"/>
+  <text x="322" y="198" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#FAF7EE">RAW BARK</text>
+  <text x="322" y="216" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#A5E072">120 GSM</text>
+  <text x="322" y="234" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#FAF7EE">20M ROLL</text>
+</svg>

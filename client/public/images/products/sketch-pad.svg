@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <rect width="600" height="480" fill="#EAE5D6"/>
+  <circle cx="150" cy="350" r="130" fill="#2A7B44" fill-opacity="0.1"/>
+  <!-- Backing board -->
+  <rect x="166" y="88" width="276" height="320" rx="6" fill="#7A4A28" stroke="#4D2C16" stroke-width="2.5"/>
+  <!-- Top glue binding -->
+  <rect x="166" y="88" width="276" height="34" rx="4" fill="#1F4E30"/>
+  <!-- Cold-press paper sheet -->
+  <rect x="174" y="122" width="260" height="278" fill="#FAF7EE" stroke="#D5CCB7" stroke-width="1.5"/>
+  <!-- Botanical ink sketch lines -->
+  <path d="M275 316 C275 262, 288 214, 326 178" stroke="#1F4E30" stroke-width="3" stroke-linecap="round"/>
+  <path d="M286 254 C260 242, 250 218, 260 202 C278 208, 288 228, 286 254Z" fill="#75B843" fill-opacity="0.35" stroke="#1F4E30" stroke-width="2"/>
+  <path d="M300 222 C326 226, 344 214, 348 196 C328 190, 308 200, 300 222Z" fill="#2A7B44" fill-opacity="0.3" stroke="#1F4E30" stroke-width="2"/>
+  <text x="304" y="362" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#1F4E30">STUDIO SKETCH PAD • 180 GSM</text>
+  <text x="304" y="380" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#7A4A28">COLD-PRESS RECLAIMED COTTON BLEND</text>
+</svg>

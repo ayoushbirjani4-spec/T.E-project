@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <rect width="600" height="480" fill="#EAE2D2"/>
+  <circle cx="150" cy="360" r="130" fill="#7A4A28" fill-opacity="0.1"/>
+  <!-- Layered deckle cards -->
+  <rect x="130" y="138" width="290" height="214" rx="6" transform="rotate(-7 130 138)" fill="#8B5A36" stroke="#5A361C" stroke-width="2"/>
+  <rect x="160" y="128" width="290" height="214" rx="6" transform="rotate(3 160 128)" fill="#E3DAC5" stroke="#7A4A28" stroke-width="2"/>
+  <path d="M168 122 L456 122 L452 340 L164 336 Z" fill="#FAF6EC" stroke="#1F4E30" stroke-width="2.5"/>
+  <!-- Botanical pressed leaf motif -->
+  <path d="M235 280 C268 232, 312 195, 368 168" stroke="#1F4E30" stroke-width="3" stroke-linecap="round"/>
+  <path d="M276 235 C258 212, 260 186, 276 172 C292 188, 294 214, 276 235Z" fill="#2A7B44"/>
+  <path d="M312 206 C332 214, 354 210, 366 196 C348 182, 326 186, 312 206Z" fill="#75B843"/>
+  <path d="M286 226 C308 242, 336 244, 352 232 C334 214, 306 212, 286 226Z" fill="#75B843" fill-opacity="0.85"/>
+  <text x="310" y="312" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#1F4E30">300 GSM BOTANICAL DECKLE</text>
+</svg>

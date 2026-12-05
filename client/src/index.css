@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #f3efe6;
+    color: #1f4e30;
+    background-image: radial-gradient(rgba(122, 74, 40, 0.045) 1px, transparent 0),
+      radial-gradient(rgba(31, 78, 48, 0.03) 1px, transparent 0);
+    background-size: 28px 28px;
+    background-position: 0 0, 14px 14px;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+}
+
+.paper-card {
+  background-color: #faf8f2;
+  border: 1px solid #e4dec9;
+  box-shadow: 0 10px 28px -14px rgba(31, 78, 48, 0.15);
+}
+
+.kraft-badge {
+  background-color: #7a4a28;
+  color: #faf8f2;
+}
+
+.torn-top {
+  clip-path: polygon(
+    0% 12%, 4% 2%, 8% 14%, 13% 3%, 18% 12%, 23% 1%, 28% 13%, 34% 3%,
+    39% 14%, 45% 2%, 50% 13%, 56% 4%, 62% 14%, 68% 2%, 74% 13%, 80% 3%,
+    86% 14%, 92% 2%, 96% 12%, 100% 4%, 100% 100%, 0% 100%
+  );
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <rect width="600" height="480" fill="#ECE6D8"/>
+  <circle cx="140" cy="110" r="120" fill="#2A7B44" fill-opacity="0.1"/>
+  <!-- Back sheet -->
+  <rect x="176" y="72" width="268" height="336" rx="6" transform="rotate(-4 176 72)" fill="#E3DAC6" stroke="#7A4A28" stroke-width="2"/>
+  <!-- Front cream letterhead -->
+  <rect x="168" y="68" width="272" height="342" rx="6" fill="#FAF6EC" stroke="#1F4E30" stroke-width="2.5"/>
+  <!-- Fiber flecks -->
+  <circle cx="215" cy="160" r="1.8" fill="#7A4A28" fill-opacity="0.45"/>
+  <circle cx="388" cy="210" r="1.5" fill="#7A4A28" fill-opacity="0.4"/>
+  <circle cx="260" cy="340" r="2" fill="#2A7B44" fill-opacity="0.3"/>
+  <circle cx="345" cy="142" r="1.4" fill="#7A4A28" fill-opacity="0.4"/>
+  <!-- Header mark -->
+  <rect x="200" y="102" width="10" height="36" rx="2" fill="#7A4A28"/>
+  <path d="M210 118 C215 104, 232 100, 236 100 C235 112, 224 120, 210 118Z" fill="#2A7B44"/>
+  <path d="M210 120 C220 120, 232 126, 235 135 C224 136, 213 128, 210 120Z" fill="#75B843"/>
+  <text x="248" y="122" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1F4E30">Khazaano Heritage</text>
+  <text x="248" y="138" font-family="sans-serif" font-size="10" letter-spacing="1.5" fill="#7A4A28">110 GSM VELLUM STOCK</text>
+  <!-- Ruled subtle text lines -->
+  <line x1="200" y1="175" x2="404" y2="175" stroke="#D5CCB7" stroke-width="2"/>
+  <line x1="200" y1="205" x2="380" y2="205" stroke="#D5CCB7" stroke-width="2"/>
+  <line x1="200" y1="235" x2="395" y2="235" stroke="#D5CCB7" stroke-width="2"/>
+  <line x1="200" y1="265" x2="340" y2="265" stroke="#D5CCB7" stroke-width="2"/>
+  <!-- Wax seal / eco stamp -->
+  <circle cx="372" cy="342" r="28" fill="#2A7B44" fill-opacity="0.14" stroke="#2A7B44" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="372" y="346" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1F4E30">110 GSM</text>
+</svg>
