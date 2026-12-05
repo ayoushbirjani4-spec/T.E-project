@@ -13,10 +13,27 @@ import { errorHandler, notFound } from './middleware/errorHandler.js';
 
 const app = express();
 
+// Required behind reverse proxies (Vercel, Render, Cloudflare, Railway)
+app.set('trust proxy', 1);
+
+const allowedOrigins = (process.env.CLIENT_ORIGIN || '')
+  .split(',')
+  .map((s) => s.trim().replace(/\/+$/, ''))
+  .filter(Boolean);
+
 app.use(helmet({ crossOriginResourcePolicy: false }));
 app.use(
   cors({
-    origin: process.env.CLIENT_ORIGIN ? process.env.CLIENT_ORIGIN.split(',') : '*',
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigins.length === 0) {
+        return callback(null, true);
+      }
+      const normalized = origin.replace(/\/+$/, '');
+      if (allowedOrigins.includes(normalized)) {
+        return callback(null, true);
+      }
+      return callback(new Error(`CORS blocked origin: ${origin}`));
+    },
     credentials: true,
   })
 );
@@ -34,6 +51,14 @@ const apiLimiter = rateLimit({
 });
 
 app.use('/api', apiLimiter);
+
+app.get('/', (req, res) => {
+  res.json({
+    service: 'Khazaano (خزانو) API',
+    status: 'running',
+    health: '/api/health',
+  });
+});
 
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', brand: 'Khazaano (خزانو)', timestamp: new Date().toISOString() });
