@@ -5,13 +5,18 @@ import { seedDatabaseIfEmpty } from '../seedData.js';
 
 dotenv.config();
 
-let seededCheckDone = false;
+let seedPromise = null;
 
 export default async function handler(req, res) {
   await connectDB(process.env.MONGO_URI);
-  if (!seededCheckDone && process.env.AUTO_SEED === 'true') {
-    seededCheckDone = true;
-    await seedDatabaseIfEmpty();
+  if (process.env.AUTO_SEED === 'true') {
+    if (!seedPromise) {
+      seedPromise = seedDatabaseIfEmpty().catch((err) => {
+        seedPromise = null;
+        throw err;
+      });
+    }
+    await seedPromise;
   }
   return app(req, res);
 }
