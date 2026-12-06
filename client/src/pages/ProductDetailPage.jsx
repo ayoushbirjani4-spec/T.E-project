@@ -94,7 +94,7 @@ export default function ProductDetailPage() {
         className="inline-flex items-center gap-1.5 text-sm font-semibold text-kraft hover:text-pine"
       >
         <ArrowLeft className="w-4 h-4" />
-        Back to Recycled Paper Shop
+        Back to Shop
       </Link>
 
       <div className="grid lg:grid-cols-12 gap-10 items-start">

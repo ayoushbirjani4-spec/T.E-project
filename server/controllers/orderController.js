@@ -3,9 +3,9 @@ import Product from '../models/Product.js';
 import User from '../models/User.js';
 import { ApiError, asyncHandler } from '../middleware/errorHandler.js';
 
-const FREE_SHIPPING_THRESHOLD = 35;
-const FLAT_SHIPPING_FEE = 4.5;
-const CREDITS_PER_DOLLAR = 100; // 100 Eco-Credits = $1.00 discount
+const FREE_SHIPPING_THRESHOLD = 3000;
+const FLAT_SHIPPING_FEE = 250;
+const RUPEES_PER_CREDIT = 2; // 1 Eco-Credit = Rs. 2 discount
 
 function generateOrderNumber() {
   const rand = Math.floor(1000 + Math.random() * 9000);
@@ -70,10 +70,10 @@ export const createOrder = asyncHandler(async (req, res) => {
   // Redeem eco-credits safely (max: user balance AND max 30% of subtotal)
   const user = await User.findById(req.user._id);
   const requestedCredits = Math.max(0, Math.floor(Number(ecoCreditsToRedeem) || 0));
-  const maxCreditsForOrder = Math.floor(subtotal * 0.3 * CREDITS_PER_DOLLAR);
+  const maxCreditsForOrder = Math.floor((subtotal * 0.3) / RUPEES_PER_CREDIT);
   const ecoCreditsUsed = Math.min(requestedCredits, user.ecoCredits, maxCreditsForOrder);
-  const discountAmount = Number((ecoCreditsUsed / CREDITS_PER_DOLLAR).toFixed(2));
-  const totalAmount = Number(Math.max(0, subtotal + shippingFee - discountAmount).toFixed(2));
+  const discountAmount = Math.round(ecoCreditsUsed * RUPEES_PER_CREDIT);
+  const totalAmount = Math.round(Math.max(0, subtotal + shippingFee - discountAmount));
 
   // Deduct stock
   for (const line of resolvedItems) {

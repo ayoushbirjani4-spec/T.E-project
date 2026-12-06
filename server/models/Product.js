@@ -20,7 +20,7 @@ const productSchema = new mongoose.Schema(
     category: {
       type: String,
       required: true,
-      enum: ['Office & Print', 'Artisan & Seeded', 'Kraft & Packaging', 'Notebooks & Journals'],
+      enum: ['Gifting & Invitations', 'Artisan & Seeded', 'Notebooks & Journals'],
     },
     price: { type: Number, required: true, min: 0 },
     compareAtPrice: { type: Number, min: 0 },

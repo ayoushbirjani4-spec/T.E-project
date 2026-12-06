@@ -1,117 +1,218 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Factory, Layers, Recycle, Sprout, TrendingUp } from 'lucide-react';
+import {
+  ArrowRight,
+  Compass,
+  Gift,
+  HeartHandshake,
+  Leaf,
+  Recycle,
+  Sprout,
+  Target,
+  Users,
+} from 'lucide-react';
 
 export default function AboutPage() {
+  const values = [
+    {
+      icon: Leaf,
+      title: 'Zero-Tree Craft',
+      desc: 'Every product begins with clean waste paper collected from campuses and homes—never newly cut trees.',
+    },
+    {
+      icon: Sprout,
+      title: 'Chlorine-Free & Handmade',
+      desc: 'We hand-pulp and air-dry each small batch without harsh chemical bleaches, preserving natural fiber warmth.',
+    },
+    {
+      icon: HeartHandshake,
+      title: 'Student-Led & Community-First',
+      desc: 'Contributors earn Eco-Credits for sharing waste paper, turning classmates and neighbors into eco-supporters.',
+    },
+    {
+      icon: Gift,
+      title: 'Purposeful Eco-Gifting',
+      desc: 'From gift cards and nikkah/event invitations to plantable cards, we make sustainable gifting personal and affordable.',
+    },
+  ];
+
+  const audiences = [
+    {
+      icon: Users,
+      title: 'Students & Campus Societies',
+      desc: 'Turning end-of-semester notes and scrap paper into notebooks, sketch pads, and event stationery.',
+    },
+    {
+      icon: Gift,
+      title: 'Thoughtful Gifting & Events',
+      desc: 'Crafting small-batch gift cards, envelopes, tags, and invitations for birthdays, weddings, and celebrations.',
+    },
+    {
+      icon: Recycle,
+      title: 'Local Homes & Studios',
+      desc: 'Giving households a simple way to donate clean paper while artists get textured deckle & seeded sheets.',
+    },
+  ];
+
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-14">
-      <div className="grid lg:grid-cols-12 gap-8 items-center">
+      {/* Hero Story */}
+      <section className="grid lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-4">
-          <span className="text-xs font-bold uppercase tracking-widest text-kraft">
-            Technology Entrepreneurship Venture • Khazaano (خزانو)
+          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sprout/20 border border-sprout/40 text-xs font-bold uppercase tracking-widest text-pine">
+            <Sprout className="w-3.5 h-3.5 text-forest" />
+            About Us • Khazaano (خزانو)
           </span>
           <h1 className="font-display text-3xl sm:text-5xl font-bold text-pine leading-tight">
-            Turning Paper Waste Into a Self-Sustaining Circular Treasury
+            A Student-Led Pakistani Studio Turning Paper Waste Into Treasure
           </h1>
           <p className="text-base text-pine-muted leading-relaxed">
-            Every semester and fiscal quarter, universities, offices, and print presses discard
-            tons of clean cellulose paper into mixed municipal dumps. Khazaano closes that loop by
-            claiming waste paper directly at the source, pulping it cleanly, and selling high-grade
-            recycled papers back to the community online.
+            In Sindhi and Urdu, <strong className="text-pine">Khazaano (خزانو)</strong> means{' '}
+            <em>treasure</em>. Started by students in Pakistan who noticed how much clean paper
+            gets thrown away every semester across hostels, classrooms, and homes, Khazaano turns
+            that everyday waste into something worth keeping.
           </p>
-        </div>
-
-        <div className="lg:col-span-5 paper-card rounded-3xl p-6 text-center space-y-3">
-          <img
-            src="/khazaano-logo.png"
-            alt="Khazaano Brand Story"
-            className="w-40 h-40 mx-auto object-contain"
-          />
-          <p className="text-xs text-pine-muted leading-relaxed">
-            Our logo pairs a torn brown reclaimed-paper stem with two sprouting leaves—embodying
-            regenerative manufacturing.
+          <p className="text-base text-pine-muted leading-relaxed">
+            We are starting small and intentional—handcrafting small-batch gift cards, event
+            invitations, wildflower seeded sheets, and hand-stitched journals right from reclaimed
+            paper. Every order is priced in Pakistani Rupees and tracks the real kilograms of paper
+            saved from local trash.
           </p>
-        </div>
-      </div>
-
-      {/* Circular Business Model */}
-      <section className="grid md:grid-cols-3 gap-6">
-        <div className="paper-card rounded-2xl p-6 space-y-3">
-          <div className="w-11 h-11 rounded-xl bg-kraft/15 text-kraft flex items-center justify-center">
-            <Recycle className="w-5 h-5" />
+          <div className="flex flex-wrap gap-3 pt-2">
+            <Link
+              to="/shop"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-forest hover:bg-forest-dark text-paper text-sm font-semibold transition-colors"
+            >
+              Explore Our Shop
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              to="/process"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-pine/20 bg-paper hover:bg-sand/60 text-pine text-sm font-semibold transition-colors"
+            >
+              See How We Make It
+            </Link>
           </div>
-          <h2 className="font-display text-xl font-bold text-pine">1. Zero-Cost Feedstock Loop</h2>
-          <p className="text-sm text-pine-muted leading-relaxed">
-            Instead of buying virgin wood pulp, Khazaano sources scrap via our online Waste
-            Reclamation Portal. Contributors earn store Eco-Credits rather than cash—turning
-            suppliers into repeat paper buyers.
-          </p>
         </div>
 
-        <div className="paper-card rounded-2xl p-6 space-y-3">
+        <div className="lg:col-span-5 paper-card rounded-3xl p-8 text-center space-y-4">
+          <div className="w-44 h-44 mx-auto rounded-2xl bg-cream border border-sand p-4 flex items-center justify-center shadow-sm">
+            <img
+              src="/khazaano-logo.png"
+              alt="Khazaano (خزانو) Emblem"
+              className="w-full h-full object-contain"
+            />
+          </div>
+          <div className="space-y-1">
+            <h2 className="font-display text-xl font-bold text-pine">
+              Khazaano Circular Paper Studio
+            </h2>
+            <p className="text-xs text-pine-muted leading-relaxed">
+              A torn brown kraft stem sprouting two fresh green leaves—symbolizing discarded paper
+              fibers returning to life without cutting down trees.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Mission & Vision */}
+      <section className="grid md:grid-cols-2 gap-6">
+        <div className="paper-card rounded-3xl p-7 space-y-3">
           <div className="w-11 h-11 rounded-xl bg-forest/15 text-forest flex items-center justify-center">
-            <Factory className="w-5 h-5" />
+            <Target className="w-5 h-5" />
           </div>
-          <h2 className="font-display text-xl font-bold text-pine">2. Low-Water Hydro-Pulping</h2>
-          <p className="text-sm text-pine-muted leading-relaxed">
-            Sorted paper is shredded, soaked in closed-loop water vats, and de-inked using gentle
-            enzyme/soap flotation—eliminating chlorine bleaches while conserving 26.5 L of water per
-            kg.
+          <h2 className="font-display text-2xl font-bold text-pine">Our Mission</h2>
+          <p className="text-sm sm:text-base text-pine-muted leading-relaxed">
+            To make sustainable, handmade paper and eco-gifting accessible across Pakistan—starting
+            with small student-crafted batches and rewarding anyone who shares waste paper with
+            Eco-Credits.
           </p>
         </div>
 
-        <div className="paper-card rounded-2xl p-6 space-y-3">
-          <div className="w-11 h-11 rounded-xl bg-sprout/25 text-pine flex items-center justify-center">
-            <TrendingUp className="w-5 h-5 text-forest" />
+        <div className="paper-card rounded-3xl p-7 space-y-3">
+          <div className="w-11 h-11 rounded-xl bg-kraft/15 text-kraft flex items-center justify-center">
+            <Compass className="w-5 h-5" />
           </div>
-          <h2 className="font-display text-xl font-bold text-pine">3. Value-Added D2C Margin</h2>
-          <p className="text-sm text-pine-muted leading-relaxed">
-            By transforming low-value scrap into specialty 240 GSM wildflower seeded cards, 100 GSM
-            field journals, and office reams, Khazaano captures strong sustainable unit margins.
+          <h2 className="font-display text-2xl font-bold text-pine">Our Vision</h2>
+          <p className="text-sm sm:text-base text-pine-muted leading-relaxed">
+            A local culture where greeting cards, invitations, and everyday notebooks are crafted
+            from reclaimed paper rather than virgin trees—proving small student efforts can spark
+            lasting environmental change.
           </p>
         </div>
       </section>
 
-      {/* Product Tiers */}
-      <section className="rounded-3xl bg-pine text-paper p-8 sm:p-10 space-y-6">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <h2 className="font-display text-2xl sm:text-3xl font-bold">
-              Four Recycled Product Pillars
-            </h2>
-            <p className="text-sm text-paper/75 mt-1">
-              Engineered to match every campus, creative studio, and corporate need.
-            </p>
-          </div>
-          <Link
-            to="/shop"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-sprout text-pine text-sm font-bold self-start"
-          >
-            Explore Catalog
-            <ArrowRight className="w-4 h-4" />
-          </Link>
+      {/* Core Values */}
+      <section className="space-y-6">
+        <div className="space-y-1">
+          <span className="text-xs font-bold uppercase tracking-widest text-kraft">
+            What Guides Us
+          </span>
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-pine">
+            Our Core Principles
+          </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
-          <div className="p-4 rounded-2xl bg-paper/10 border border-paper/15 space-y-1.5">
-            <Layers className="w-5 h-5 text-sprout-light" />
-            <h3 className="font-bold">Office &amp; Print</h3>
-            <p className="text-xs text-paper/75">80–110 GSM laser/inkjet certified A4 reams.</p>
-          </div>
-          <div className="p-4 rounded-2xl bg-paper/10 border border-paper/15 space-y-1.5">
-            <Sprout className="w-5 h-5 text-sprout-light" />
-            <h3 className="font-bold">Artisan &amp; Seeded</h3>
-            <p className="text-xs text-paper/75">240–300 GSM deckle-edge plantable cardstock.</p>
-          </div>
-          <div className="p-4 rounded-2xl bg-paper/10 border border-paper/15 space-y-1.5">
-            <Recycle className="w-5 h-5 text-sprout-light" />
-            <h3 className="font-bold">Kraft &amp; Packaging</h3>
-            <p className="text-xs text-paper/75">120–400 GSM kraft wrap rolls &amp; rigid mailers.</p>
-          </div>
-          <div className="p-4 rounded-2xl bg-paper/10 border border-paper/15 space-y-1.5">
-            <Factory className="w-5 h-5 text-sprout-light" />
-            <h3 className="font-bold">Notebooks &amp; Sketch</h3>
-            <p className="text-xs text-paper/75">Thread-sewn field journals &amp; cold-press pads.</p>
-          </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {values.map(({ icon: Icon, title, desc }) => (
+            <div key={title} className="paper-card rounded-2xl p-6 space-y-3">
+              <div className="w-10 h-10 rounded-xl bg-sprout/20 text-forest flex items-center justify-center">
+                <Icon className="w-5 h-5" />
+              </div>
+              <h3 className="font-display text-lg font-bold text-pine">{title}</h3>
+              <p className="text-sm text-pine-muted leading-relaxed">{desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Who We Serve */}
+      <section className="rounded-3xl bg-paper border border-sand p-8 sm:p-10 space-y-6">
+        <div className="space-y-1">
+          <span className="text-xs font-bold uppercase tracking-widest text-forest">
+            Growing Together Locally
+          </span>
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-pine">
+            Who We Craft For
+          </h2>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          {audiences.map(({ icon: Icon, title, desc }) => (
+            <div key={title} className="rounded-2xl bg-cream border border-sand p-6 space-y-2.5">
+              <Icon className="w-5 h-5 text-kraft" />
+              <h3 className="font-display text-lg font-bold text-pine">{title}</h3>
+              <p className="text-sm text-pine-muted leading-relaxed">{desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Closing CTA */}
+      <section className="rounded-3xl bg-pine text-paper p-8 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div className="space-y-2 max-w-xl">
+          <h2 className="font-display text-2xl sm:text-3xl font-bold">
+            Support Our Student Circular Studio
+          </h2>
+          <p className="text-sm text-paper/80 leading-relaxed">
+            Whether you are picking up handmade gift cards and invitations or sharing old notebooks
+            for pulping, every small contribution helps us grow responsibly.
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-3 shrink-0">
+          <Link
+            to="/reclaim"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-sprout text-pine hover:bg-sprout-light text-sm font-bold transition-colors"
+          >
+            <Recycle className="w-4 h-4" />
+            Reclaim Waste Paper
+          </Link>
+          <Link
+            to="/shop"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-paper/30 hover:bg-paper/10 text-paper text-sm font-semibold transition-colors"
+          >
+            Browse Shop
+            <ArrowRight className="w-4 h-4" />
+          </Link>
         </div>
       </section>
     </div>

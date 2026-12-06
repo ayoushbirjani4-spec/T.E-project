@@ -1,30 +1,17 @@
-import { createContext, useContext, useState } from 'react';
+import { createContext, useContext } from 'react';
 
 const CurrencyContext = createContext(null);
-const PKR_RATE = 278;
 
 export function CurrencyProvider({ children }) {
-  const [currency, setCurrency] = useState(
-    () => localStorage.getItem('khazaano_currency') || 'USD'
-  );
+  const currency = 'PKR';
 
-  const toggleCurrency = () => {
-    const next = currency === 'USD' ? 'PKR' : 'USD';
-    setCurrency(next);
-    localStorage.setItem('khazaano_currency', next);
-  };
-
-  const formatPrice = (usdAmount = 0) => {
-    const num = Number(usdAmount) || 0;
-    if (currency === 'PKR') {
-      const pkr = Math.round(num * PKR_RATE);
-      return `Rs. ${pkr.toLocaleString()}`;
-    }
-    return `$${num.toFixed(2)}`;
+  const formatPrice = (pkrAmount = 0) => {
+    const num = Math.round(Number(pkrAmount) || 0);
+    return `Rs. ${num.toLocaleString('en-PK')}`;
   };
 
   return (
-    <CurrencyContext.Provider value={{ currency, toggleCurrency, formatPrice }}>
+    <CurrencyContext.Provider value={{ currency, formatPrice }}>
       {children}
     </CurrencyContext.Provider>
   );

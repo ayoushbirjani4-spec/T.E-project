@@ -12,9 +12,8 @@ import { apiRequest } from '../api/client';
 import { useCurrency } from '../context/CurrencyContext';
 
 const DEFAULT_IMAGES = {
-  'Office & Print': '/images/products/office-ream.svg',
+  'Gifting & Invitations': '/images/products/gift-cards.svg',
   'Artisan & Seeded': '/images/products/seeded-paper.svg',
-  'Kraft & Packaging': '/images/products/kraft-roll.svg',
   'Notebooks & Journals': '/images/products/field-journal.svg',
 };
 
@@ -32,16 +31,16 @@ export default function AdminDashboardPage() {
     name: '',
     shortTagline: '',
     description: '',
-    category: 'Office & Print',
-    price: 12,
-    gsm: 90,
-    sheetsPerPack: 250,
-    dimensions: 'A4 (210 × 297 mm)',
-    fiberSource: '100% Reclaimed Campus & Office Scrap',
-    textureFinish: 'Natural Matte Grain',
+    category: 'Gifting & Invitations',
+    price: 1200,
+    gsm: 250,
+    sheetsPerPack: 12,
+    dimensions: 'A6 (105 × 148 mm)',
+    fiberSource: '100% Reclaimed Campus & Household Scrap',
+    textureFinish: 'Hand-Pressed Matte Grain',
     colorTone: 'Warm Cream',
-    wasteDivertedKg: 2.0,
-    stock: 40,
+    wasteDivertedKg: 1.5,
+    stock: 25,
     isPlantable: false,
     isFeatured: false,
   });
@@ -108,7 +107,7 @@ export default function AdminDashboardPage() {
           sheetsPerPack: Number(newProduct.sheetsPerPack),
           wasteDivertedKg: Number(newProduct.wasteDivertedKg),
           stock: Number(newProduct.stock),
-          image: DEFAULT_IMAGES[newProduct.category] || DEFAULT_IMAGES['Office & Print'],
+          image: DEFAULT_IMAGES[newProduct.category] || DEFAULT_IMAGES['Gifting & Invitations'],
         },
       });
       setBanner(`Created product "${newProduct.name}".`);
@@ -379,17 +378,16 @@ export default function AdminDashboardPage() {
                 onChange={(e) => setNewProduct({ ...newProduct, category: e.target.value })}
                 className="px-3 py-2 rounded-xl bg-cream border border-sand text-xs font-semibold"
               >
-                <option>Office &amp; Print</option>
+                <option>Gifting &amp; Invitations</option>
                 <option>Artisan &amp; Seeded</option>
-                <option>Kraft &amp; Packaging</option>
                 <option>Notebooks &amp; Journals</option>
               </select>
               <input
                 type="number"
-                step="0.5"
-                min={1}
+                step="50"
+                min={50}
                 required
-                placeholder="Price ($)"
+                placeholder="Price (Rs.)"
                 value={newProduct.price}
                 onChange={(e) => setNewProduct({ ...newProduct, price: e.target.value })}
                 className="px-3 py-2 rounded-xl bg-cream border border-sand text-xs"

@@ -28,13 +28,13 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-sm text-paper/75 max-w-md leading-relaxed">
-              We reclaim post-consumer waste paper directly from campuses, offices, and print
-              houses—transforming discarded cellulose into high-craft eco-reams, seeded sheets,
-              and kraft packaging.
+              A small student-led circular paper studio in Pakistan reclaiming clean waste paper
+              from campuses and homes—handcrafting eco gift cards, invitations, seeded sheets, and
+              notebooks.
             </p>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-forest/40 border border-sprout/30 text-xs text-sprout-light">
               <Recycle className="w-3.5 h-3.5" />
-              <span>100% Chlorine-Free Circular Paper Venture</span>
+              <span>100% Chlorine-Free • Student-Led in Pakistan</span>
             </div>
           </div>
 
@@ -43,7 +43,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-paper/75">
               <li>
                 <Link to="/shop" className="hover:text-sprout-light transition-colors">
-                  Recycled Paper Store
+                  Shop Collection
                 </Link>
               </li>
               <li>
@@ -52,8 +52,13 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/about" className="hover:text-sprout-light transition-colors">
+                <Link to="/process" className="hover:text-sprout-light transition-colors">
                   How We Pulp &amp; Press
+                </Link>
+              </li>
+              <li>
+                <Link to="/about" className="hover:text-sprout-light transition-colors">
+                  About Us
                 </Link>
               </li>
               <li>
@@ -65,11 +70,11 @@ export default function Footer() {
           </div>
 
           <div className="space-y-3">
-            <h4 className="font-display font-semibold text-paper text-base">Venture Hub</h4>
+            <h4 className="font-display font-semibold text-paper text-base">Studio Hub</h4>
             <ul className="space-y-2.5 text-sm text-paper/75">
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-sprout shrink-0 mt-0.5" />
-                <span>Circular Mill &amp; Innovation Studio, Campus Incubator</span>
+                <span>Small-Batch Paper Studio, Karachi, Pakistan</span>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-sprout shrink-0" />
@@ -77,7 +82,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Leaf className="w-4 h-4 text-sprout shrink-0" />
-                <span>Technology Entrepreneurship Project</span>
+                <span>Student-Led Sustainable Paper Collective</span>
               </li>
             </ul>
           </div>

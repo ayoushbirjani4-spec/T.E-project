@@ -5,9 +5,8 @@ import ProductCard from '../components/ProductCard';
 
 const CATEGORIES = [
   'All',
-  'Office & Print',
+  'Gifting & Invitations',
   'Artisan & Seeded',
-  'Kraft & Packaging',
   'Notebooks & Journals',
 ];
 
@@ -54,14 +53,14 @@ export default function ShopPage() {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-sand pb-6">
         <div>
           <span className="text-xs font-bold uppercase tracking-widest text-kraft">
-            Khazaano Paper Catalog
+            Khazaano Small-Batch Store
           </span>
           <h1 className="font-display text-3xl sm:text-4xl font-bold text-pine mt-1">
-            Recycled &amp; Reclaimed Papers
+            Handmade Papers &amp; Eco-Gifting
           </h1>
           <p className="text-sm text-pine-muted mt-1.5 max-w-2xl">
-            Every sheet is milled from source-separated waste paper—graded by GSM weight, fiber
-            origin, and real kilograms diverted from landfills.
+            Every edition is handcrafted in small student batches from reclaimed waste paper—spanning
+            gift cards, invitations, plantable seeded sheets, and hand-stitched journals.
           </p>
         </div>
         <span className="text-xs font-semibold text-pine bg-paper border border-sand px-3.5 py-1.5 rounded-full self-start md:self-auto">
@@ -79,7 +78,7 @@ export default function ShopPage() {
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search A4 ream, seeded, kraft, 300 GSM..."
+              placeholder="Search gift cards, invitations, seeded, journal..."
               className="w-full pl-10 pr-9 py-2.5 rounded-full bg-cream border border-sand text-sm text-pine placeholder:text-pine-muted/70 focus:outline-none focus:border-forest"
             />
             {search && (

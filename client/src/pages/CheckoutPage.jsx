@@ -27,11 +27,11 @@ export default function CheckoutPage() {
 
   const maxRedeemable = Math.min(
     user?.ecoCredits || 0,
-    Math.floor(subtotal * 0.3 * 100)
+    Math.floor((subtotal * 0.3) / 2)
   );
   const creditsApplied = useCredits ? maxRedeemable : 0;
-  const discountAmount = Number((creditsApplied / 100).toFixed(2));
-  const finalTotal = Math.max(0, Number((subtotal + shippingFee - discountAmount).toFixed(2)));
+  const discountAmount = Math.round(creditsApplied * 2);
+  const finalTotal = Math.max(0, Math.round(subtotal + shippingFee - discountAmount));
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -268,7 +268,7 @@ export default function CheckoutPage() {
                   Redeem {maxRedeemable} Eco-Credits
                 </span>
                 <p className="text-pine-muted">
-                  Save {formatPrice(maxRedeemable / 100)} on this order
+                  Save {formatPrice(maxRedeemable * 2)} on this order
                 </p>
               </div>
               <input

@@ -18,7 +18,7 @@ export default function CartDrawer() {
 
   if (!drawerOpen) return null;
 
-  const freeShippingRemaining = Math.max(0, 35 - subtotal);
+  const freeShippingRemaining = Math.max(0, 3000 - subtotal);
 
   return (
     <div className="fixed inset-0 z-50 flex justify-end">
@@ -67,7 +67,7 @@ export default function CartDrawer() {
               <div>
                 <p className="font-display text-lg font-semibold text-pine">Your bag is empty</p>
                 <p className="text-sm text-pine-muted mt-1">
-                  Explore our 100% reclaimed office reams, seeded sheets, and kraft wraps.
+                  Explore our handmade gift cards, invitations, seeded sheets, and field journals.
                 </p>
               </div>
               <Link
@@ -75,7 +75,7 @@ export default function CartDrawer() {
                 onClick={() => setDrawerOpen(false)}
                 className="px-5 py-2.5 rounded-full bg-forest text-paper text-sm font-semibold hover:bg-forest-dark transition-colors"
               >
-                Browse Recycled Papers
+                Browse Shop
               </Link>
             </div>
           ) : (

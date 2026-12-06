@@ -108,10 +108,10 @@ export default function ReclaimPage() {
           Claim &amp; Reclaim Waste Paper From Your Source
         </h1>
         <p className="text-sm sm:text-base text-pine-muted leading-relaxed">
-          Universities, print shops, corporate offices, and households can schedule a waste paper
-          pickup with Khazaano. Once weighed and collected, you earn{' '}
-          <strong className="text-forest">10 Eco-Credits per kg</strong> redeemable on any recycled
-          paper order.
+          Students, households, and local offices can schedule a small-batch waste paper pickup
+          with our team. Once weighed and collected, you earn{' '}
+          <strong className="text-forest">10 Eco-Credits per kg</strong> redeemable on any
+          handcrafted Khazaano order.
         </p>
       </div>
 
@@ -308,9 +308,9 @@ export default function ReclaimPage() {
               <p className="font-semibold text-pine">Accepted Waste Quality Guidelines:</p>
               <ul className="list-disc pl-4 space-y-1">
                 <li>Keep waste paper dry and free of food grease or wet organic matter.</li>
-                <li>Staples and paperclips are okay—our hydro-pulper screens them out cleanly.</li>
+                <li>Staples and paperclips are okay—we screen them out during hand-pulping.</li>
                 <li>
-                  <strong>100 Eco-Credits = $1.00</strong> discount at Khazaano checkout (up to 30%
+                  <strong>1 Eco-Credit = Rs. 2</strong> discount at Khazaano checkout (up to 30%
                   per order).
                 </li>
               </ul>

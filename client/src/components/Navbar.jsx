@@ -11,12 +11,9 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
-import { useCurrency } from '../context/CurrencyContext';
-
 export default function Navbar() {
   const { user, isAuthenticated, isAdmin } = useAuth();
   const { itemCount, setDrawerOpen } = useCart();
-  const { currency, toggleCurrency } = useCurrency();
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const navLinkClass = ({ isActive }) =>
@@ -32,9 +29,9 @@ export default function Navbar() {
       <div className="bg-pine text-paper text-xs py-1.5 px-4 text-center flex items-center justify-center gap-2">
         <Leaf className="w-3.5 h-3.5 text-sprout shrink-0" />
         <span>
-          Closed-Loop Paper Mill: Reclaim waste paper for{' '}
+          Pakistani Student-Led Paper Studio: Reclaim waste paper for{' '}
           <strong className="text-sprout-light">Eco-Credits</strong> &amp; free local delivery on
-          orders over $35
+          orders over Rs. 3,000
         </span>
       </div>
 
@@ -67,13 +64,16 @@ export default function Navbar() {
             Home
           </NavLink>
           <NavLink to="/shop" className={navLinkClass}>
-            Shop Paper
+            Shop
           </NavLink>
           <NavLink to="/reclaim" className={navLinkClass}>
             Reclaim Waste
           </NavLink>
-          <NavLink to="/about" className={navLinkClass}>
+          <NavLink to="/process" className={navLinkClass}>
             Our Process
+          </NavLink>
+          <NavLink to="/about" className={navLinkClass}>
+            About Us
           </NavLink>
           {isAdmin && (
             <NavLink to="/admin" className={navLinkClass}>
@@ -87,14 +87,9 @@ export default function Navbar() {
 
         {/* Actions */}
         <div className="flex items-center gap-2 sm:gap-3">
-          <button
-            type="button"
-            onClick={toggleCurrency}
-            title="Switch display currency"
-            className="hidden sm:inline-flex items-center px-2.5 py-1.5 rounded-full border border-sand bg-paper text-xs font-semibold text-kraft hover:border-kraft transition-colors"
-          >
-            {currency}
-          </button>
+          <span className="hidden sm:inline-flex items-center px-2.5 py-1.5 rounded-full border border-sand bg-paper text-xs font-semibold text-kraft">
+            PKR (Rs.)
+          </span>
 
           {isAuthenticated ? (
             <Link
@@ -153,13 +148,16 @@ export default function Navbar() {
               Home
             </NavLink>
             <NavLink to="/shop" className={navLinkClass} onClick={() => setMobileOpen(false)}>
-              Shop Paper
+              Shop
             </NavLink>
             <NavLink to="/reclaim" className={navLinkClass} onClick={() => setMobileOpen(false)}>
               Reclaim Waste
             </NavLink>
-            <NavLink to="/about" className={navLinkClass} onClick={() => setMobileOpen(false)}>
+            <NavLink to="/process" className={navLinkClass} onClick={() => setMobileOpen(false)}>
               Our Process
+            </NavLink>
+            <NavLink to="/about" className={navLinkClass} onClick={() => setMobileOpen(false)}>
+              About Us
             </NavLink>
             {isAdmin && (
               <NavLink to="/admin" className={navLinkClass} onClick={() => setMobileOpen(false)}>
@@ -173,14 +171,10 @@ export default function Navbar() {
             )}
           </div>
           <div className="pt-2 border-t border-sand flex items-center justify-between">
-            <span className="text-xs text-pine-muted">Display Currency</span>
-            <button
-              type="button"
-              onClick={toggleCurrency}
-              className="px-3 py-1 rounded-full border border-sand bg-cream text-xs font-semibold text-kraft"
-            >
-              {currency} (Switch)
-            </button>
+            <span className="text-xs text-pine-muted">Currency</span>
+            <span className="px-3 py-1 rounded-full border border-sand bg-cream text-xs font-semibold text-kraft">
+              PKR (Rs.)
+            </span>
           </div>
         </div>
       )}

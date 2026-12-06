@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <rect width="600" height="480" fill="#EAE4D5"/>
+  <circle cx="470" cy="110" r="135" fill="#75B843" fill-opacity="0.14"/>
+  <circle cx="120" cy="380" r="115" fill="#7A4A28" fill-opacity="0.10"/>
+  <!-- Kraft Envelope -->
+  <rect x="140" y="168" width="320" height="205" rx="10" fill="#C79F73" stroke="#7A4A28" stroke-width="2.5"/>
+  <path d="M140 174 L300 284 L460 174" stroke="#7A4A28" stroke-width="2.5" fill="#B68B5C" stroke-linejoin="round"/>
+  <!-- Gift Card emerging from envelope -->
+  <rect x="172" y="96" width="256" height="176" rx="10" fill="#FAF7EF" stroke="#1F4E30" stroke-width="2.5"/>
+  <!-- Ribbon & Botanical Seal -->
+  <rect x="172" y="138" width="256" height="32" fill="#1F4E30"/>
+  <circle cx="300" cy="154" r="24" fill="#75B843" stroke="#FAF7EF" stroke-width="2.5"/>
+  <path d="M300 164 C300 150, 312 142, 318 142 C318 154, 310 163, 300 164Z" fill="#1F4E30"/>
+  <path d="M300 164 C290 162, 282 153, 284 143 C293 144, 299 152, 300 164Z" fill="#FAF7EF"/>
+  <!-- Gift Card Text -->
+  <text x="300" y="205" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#1F4E30">KHAZAANO GIFT CARD</text>
+  <text x="300" y="226" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="2" fill="#7A4A28">250 GSM • RECLAIMED COTTON &amp; ENVELOPES</text>
+  <!-- Wax/Kraft Seal Tag -->
+  <rect x="218" y="308" width="164" height="28" rx="14" fill="#1F4E30"/>
+  <text x="300" y="326" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#FAF7EF">SET OF 12 • ZERO PLASTIC</text>
+</svg>

@@ -65,11 +65,11 @@ export function CartProvider({ children }) {
 
   const summary = useMemo(() => {
     const itemCount = items.reduce((acc, i) => acc + i.quantity, 0);
-    const subtotal = Number(items.reduce((acc, i) => acc + i.price * i.quantity, 0).toFixed(2));
+    const subtotal = Math.round(items.reduce((acc, i) => acc + i.price * i.quantity, 0));
     const totalWasteKg = Number(
       items.reduce((acc, i) => acc + i.wasteDivertedKg * i.quantity, 0).toFixed(2)
     );
-    const shippingFee = subtotal === 0 || subtotal >= 35 ? 0 : 4.5;
+    const shippingFee = subtotal === 0 || subtotal >= 3000 ? 0 : 250;
     return { itemCount, subtotal, shippingFee, totalWasteKg };
   }, [items]);
 

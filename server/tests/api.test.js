@@ -38,13 +38,20 @@ describe('Khazaano MERN API Integration Tests', () => {
   it('GET /api/products returns seeded recycled papers and filters by category', async () => {
     const allRes = await request(app).get('/api/products');
     assert.equal(allRes.status, 200);
-    assert.ok(allRes.body.products.length >= 8);
+    assert.ok(allRes.body.products.length >= 6);
     sampleProductId = allRes.body.products[0]._id;
 
     const seededRes = await request(app).get('/api/products?plantable=true');
     assert.equal(seededRes.status, 200);
     assert.equal(seededRes.body.products.length, 1);
     assert.equal(seededRes.body.products[0].isPlantable, true);
+
+    const giftingRes = await request(app).get(
+      `/api/products?category=${encodeURIComponent('Gifting & Invitations')}`
+    );
+    assert.equal(giftingRes.status, 200);
+    assert.equal(giftingRes.body.products.length, 2);
+    assert.equal(giftingRes.body.products[0].category, 'Gifting & Invitations');
   });
 
   it('POST /api/auth/register and /login authenticate customer & admin', async () => {
@@ -137,7 +144,7 @@ describe('Khazaano MERN API Integration Tests', () => {
     assert.equal(orderRes.status, 201);
     createdOrderId = orderRes.body.order._id;
     assert.equal(orderRes.body.order.ecoCreditsUsed, 100);
-    assert.equal(orderRes.body.order.discountAmount, 1);
+    assert.equal(orderRes.body.order.discountAmount, 200);
     assert.equal(orderRes.body.remainingEcoCredits, 70);
 
     const afterOrderProd = await request(app).get(`/api/products/${sampleProductId}`);

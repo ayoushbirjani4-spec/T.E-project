@@ -37,26 +37,26 @@ export default function HomePage() {
     {
       icon: Truck,
       step: '01',
-      title: 'Claim at Source',
-      desc: 'We collect sorted office scrap, exam papers, and print offcuts from campuses and businesses—rewarding contributors with Eco-Credits.',
+      title: 'Campus & Home Collection',
+      desc: 'Students, households, and local offices submit clean waste paper bundles—earning Eco-Credits on every kilogram shared.',
     },
     {
       icon: Droplets,
       step: '02',
-      title: 'Clean Hydro-Pulping',
-      desc: 'Zero chlorine, zero harsh bleaches. Reclaimed fibers are soaked, de-inked gently, and refined into smooth cellulose slurry.',
+      title: 'Hand-Sorted & Soaked',
+      desc: 'Zero chlorine, zero harsh bleaches. Reclaimed sheets are torn by hand, soaked, and blended into soft cellulose pulp.',
     },
     {
       icon: Factory,
       step: '03',
-      title: 'Sheet & Seed Pressing',
-      desc: 'Pulp is pressed into 80 GSM printer reams, rugged kraft rolls, or hand-deckled sheets infused with wildflower seeds.',
+      title: 'Small-Batch Pressing',
+      desc: 'We hand-press each batch using wooden deckle frames into gift cards, invitations, wildflower seeded sheets, and journal pages.',
     },
     {
       icon: PackageCheck,
       step: '04',
-      title: 'Delivered Plastic-Free',
-      desc: 'Finished paper returns to offices, studios, and students wrapped in kraft twine—closing the circular economy loop.',
+      title: 'Packed Plastic-Free',
+      desc: 'Finished packs are tied with natural twine and delivered across our local community without plastic sleeves.',
     },
   ];
 
@@ -68,7 +68,7 @@ export default function HomePage() {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sprout/20 border border-sprout/40 text-pine text-xs font-bold uppercase tracking-wider">
               <Recycle className="w-4 h-4 text-forest" />
-              Circular Waste-to-Paper Venture • خزانو
+              Pakistani Student-Led Paper Studio • خزانو
             </div>
 
             <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-bold text-pine leading-[1.1] tracking-tight">
@@ -77,9 +77,9 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-pine-muted max-w-2xl leading-relaxed">
-              <strong className="text-pine">Khazaano (خزانو)</strong> turns discarded campus,
-              office, and press waste directly into crisp recycled printer reams, raw kraft
-              packaging, and plantable seeded sheets—without cutting a single new tree.
+              <strong className="text-pine">Khazaano (خزانو)</strong> is a small student-led
+              venture in Pakistan turning discarded campus and household paper into handmade gift
+              cards, event invitations, plantable seeded sheets, and hand-stitched journals.
             </p>
 
             <div className="flex flex-wrap gap-3.5 pt-2">
@@ -87,7 +87,7 @@ export default function HomePage() {
                 to="/shop"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-forest hover:bg-forest-dark text-paper text-sm font-semibold shadow-sm transition-all"
               >
-                Shop Recycled Paper
+                Shop Collection
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
@@ -178,7 +178,7 @@ export default function HomePage() {
               </h2>
             </div>
             <Link
-              to="/about"
+              to="/process"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-forest-dark"
             >
               Read our full recycling methodology
@@ -214,14 +214,14 @@ export default function HomePage() {
               Crafted From Reclaimed Fibers
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-pine mt-1">
-              Featured Paper Editions
+              Featured Editions
             </h2>
           </div>
           <Link
             to="/shop"
             className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-pine/20 bg-paper hover:bg-sand/60 text-sm font-semibold text-pine transition-colors"
           >
-            View All Papers
+            View All Products
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
@@ -248,14 +248,14 @@ export default function HomePage() {
             <div className="space-y-3">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-paper/15 text-xs font-bold uppercase tracking-wider">
                 <Recycle className="w-3.5 h-3.5 text-sprout-light" />
-                For Campuses, Offices &amp; Homes
+                For Students, Homes &amp; Local Offices
               </span>
               <h3 className="font-display text-2xl sm:text-3xl font-bold">
-                Have stackfuls of waste paper?
+                Have extra notebooks or scrap paper?
               </h3>
               <p className="text-sm text-paper/85 leading-relaxed">
-                Submit a Waste Reclamation Claim in 60 seconds. Our collection team weighs your
-                paper at pickup and credits <strong>10 Eco-Credits per kg</strong> straight to your
+                Submit a Waste Reclamation Claim in 60 seconds. Our student team collects your
+                sorted bundles and credits <strong>10 Eco-Credits per kg</strong> straight to your
                 Khazaano account.
               </p>
             </div>
@@ -274,14 +274,14 @@ export default function HomePage() {
             <div className="space-y-3">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sprout/20 text-sprout-light text-xs font-bold uppercase tracking-wider">
                 <Award className="w-3.5 h-3.5" />
-                Verified Circular Impact
+                Small-Batch Handcrafted Impact
               </span>
               <h3 className="font-display text-2xl sm:text-3xl font-bold">
-                Switch your team to 100% reclaimed stock
+                Thoughtful stationery &amp; eco-gifting
               </h3>
               <p className="text-sm text-paper/85 leading-relaxed">
-                Every Khazaano ream, boxboard sheet, and seeded card carries an exact waste-diverted
-                footprint—helping organizations hit zero-deforestation procurement goals.
+                Every handmade gift card, invitation pack, seeded sheet, and journal tracks real
+                kilograms of paper diverted from local waste—crafted thoughtfully by students.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">

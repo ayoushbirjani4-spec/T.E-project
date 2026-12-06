@@ -69,7 +69,8 @@ export default function ProductCard({ product }) {
             </div>
             <p className="text-[11px] text-pine-muted inline-flex items-center gap-1">
               <Leaf className="w-3 h-3 text-forest" />
-              {product.sheetsPerPack} {product.category === 'Kraft & Packaging' && product.sheetsPerPack === 20 ? 'meters' : 'sheets'}
+              {product.sheetsPerPack}{' '}
+              {product.category === 'Gifting & Invitations' ? 'sets' : 'sheets'}
             </p>
           </div>
 
